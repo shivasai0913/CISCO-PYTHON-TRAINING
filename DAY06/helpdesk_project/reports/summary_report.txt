@@ -1,0 +1,68 @@
+================================================================
+IT HELPDESK - OPERATIONAL SUMMARY REPORT
+Generated: 2026-12-11T11:35:06
+================================================================
+Total tickets   : 25
+Active tickets  : 16
+Resolution rate : 36.0% (Resolved + Closed)
+
+By Status
+---------
+  Open           10   40.0%  ##########
+  In Progress     4   16.0%  ####
+  On Hold         2    8.0%  ##
+  Resolved        6   24.0%  ######
+  Closed          3   12.0%  ###
+
+By Priority
+-----------
+  Critical        4   16.0%  ####
+  High            7   28.0%  #######
+  Medium          7   28.0%  #######
+  Low             7   28.0%  #######
+
+By Category
+-----------
+  Access          4   16.0%  ####
+  Email           4   16.0%  ####
+  Hardware        6   24.0%  ######
+  Network         4   16.0%  ####
+  Other           2    8.0%  ##
+  Software        5   20.0%  #####
+
+Category x Status
+-----------------
+  Category          Open In Progress     On Hold    Resolved      Closed
+  Access               2           1           0           1           0
+  Email                2           0           1           0           1
+  Hardware             2           1           0           2           1
+  Network              1           1           0           2           0
+  Other                1           0           0           0           1
+  Software             2           1           1           1           0
+
+Active High/Critical tickets (9)
+  TKT-1001, TKT-1003, TKT-1005, TKT-1008, TKT-1009, TKT-1013, TKT-1015, TKT-1017, TKT-1023
+
+Stale active tickets (> 7 days old): 7
+  TKT-1001  High      21 days
+  TKT-1013  High      16 days
+  TKT-1005  High      13 days
+  TKT-1008  High      10 days
+  TKT-1002  Medium    19 days
+  TKT-1016  Medium    14 days
+  TKT-1019  Medium    8 days
+
+Top reporters
+  Ravi Kumar         3
+  Anil Reddy         2
+  Arjun Singh        2
+  Divya Iyer         2
+  Fatima Khan        2
+
+Data quality: 5 invalid row(s) skipped on load
+  - Row 27: missing required field(s): employee
+  - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+  - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
+  - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
+  - Row 31: duplicate ticket_id 'TKT-1003'
+================================================================

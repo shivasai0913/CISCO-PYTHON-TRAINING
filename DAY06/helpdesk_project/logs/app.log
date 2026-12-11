@@ -1,0 +1,47 @@
+2026-12-11 11:35:06,100 | INFO     | helpdesk.cli | Command: update
+2026-12-11 11:35:06,103 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 27: missing required field(s): employee
+2026-12-11 11:35:06,103 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+2026-12-11 11:35:06,103 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
+2026-12-11 11:35:06,103 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
+2026-12-11 11:35:06,103 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
+2026-12-11 11:35:06,103 | INFO     | helpdesk.repository | Loaded 25 tickets from data/tickets.csv (5 invalid rows skipped)
+2026-12-11 11:35:06,103 | INFO     | helpdesk.repository | Ticket TKT-1003 status changed: Open -> In Progress
+2026-12-11 11:35:06,103 | INFO     | helpdesk.repository | Ticket TKT-1009 status changed: Open -> In Progress
+2026-12-11 11:35:06,104 | INFO     | helpdesk.repository | Saved 25 tickets to data/tickets_updated.csv
+2026-12-11 11:35:06,159 | INFO     | helpdesk.cli | Command: update
+2026-12-11 11:35:06,161 | INFO     | helpdesk.repository | Loaded 25 tickets from data/tickets_updated.csv (0 invalid rows skipped)
+2026-12-11 11:35:06,162 | INFO     | helpdesk.repository | Ticket TKT-1021 status changed: Resolved -> Closed
+2026-12-11 11:35:06,162 | INFO     | helpdesk.repository | Saved 25 tickets to data/tickets_updated.csv
+2026-12-11 11:35:06,219 | INFO     | helpdesk.cli | Command: report
+2026-12-11 11:35:06,221 | INFO     | helpdesk.repository | Loaded 25 tickets from data/tickets_updated.csv (0 invalid rows skipped)
+2026-12-11 11:35:06,222 | INFO     | helpdesk.reports | Summary report written to reports/summary_report.txt
+2026-12-11 11:35:06,222 | INFO     | helpdesk.reports | JSON report written to reports/summary_report.json
+2026-12-11 11:35:06,278 | INFO     | helpdesk.cli | Command: report
+2026-12-11 11:35:06,281 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 27: missing required field(s): employee
+2026-12-11 11:35:06,281 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+2026-12-11 11:35:06,281 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
+2026-12-11 11:35:06,281 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
+2026-12-11 11:35:06,281 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
+2026-12-11 11:35:06,281 | INFO     | helpdesk.repository | Loaded 25 tickets from data/tickets.csv (5 invalid rows skipped)
+2026-12-11 11:35:06,282 | INFO     | helpdesk.reports | Summary report written to reports/summary_report.txt
+2026-12-11 14:07:06,720 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:07:06,745 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 27: missing required field(s): employee
+2026-12-11 14:07:06,745 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+2026-12-11 14:07:06,745 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
+2026-12-11 14:07:06,745 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
+2026-12-11 14:07:06,745 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
+2026-12-11 14:07:06,746 | INFO     | helpdesk.repository | Loaded 25 tickets from data\tickets.csv (5 invalid rows skipped)
+2026-12-11 14:07:06,746 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 27: missing required field(s): employee
+2026-12-11 14:07:06,747 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+2026-12-11 14:07:06,747 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
+2026-12-11 14:07:06,747 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
+2026-12-11 14:07:06,747 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
+2026-12-11 14:07:06,747 | INFO     | helpdesk.repository | Loaded 25 tickets from data\tickets.csv (5 invalid rows skipped)
+2026-12-11 14:28:52,731 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:28:52,743 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 27: missing required field(s): employee
+2026-12-11 14:28:52,744 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+2026-12-11 14:28:52,745 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
+2026-12-11 14:28:52,745 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
+2026-12-11 14:28:52,746 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
+2026-12-11 14:28:52,746 | INFO     | helpdesk.repository | Loaded 25 tickets from data\tickets.csv (5 invalid rows skipped)
+2026-12-11 14:29:41,898 | INFO     | helpdesk.repository | Search '1243' -> 0 result(s)

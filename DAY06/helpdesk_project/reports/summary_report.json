@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-12-11T11:35:06",
+  "total": 25,
+  "active": 16,
+  "resolution_rate": 36.0,
+  "by_category": {
+    "Access": 4,
+    "Email": 4,
+    "Hardware": 6,
+    "Network": 4,
+    "Other": 2,
+    "Software": 5
+  },
+  "by_priority": {
+    "Critical": 4,
+    "High": 7,
+    "Medium": 7,
+    "Low": 7
+  },
+  "by_status": {
+    "Open": 8,
+    "In Progress": 6,
+    "On Hold": 2,
+    "Resolved": 5,
+    "Closed": 4
+  },
+  "category_status_matrix": {
+    "Access": {
+      "Open": 1,
+      "In Progress": 2,
+      "On Hold": 0,
+      "Resolved": 1,
+      "Closed": 0
+    },
+    "Email": {
+      "Open": 2,
+      "In Progress": 0,
+      "On Hold": 1,
+      "Resolved": 0,
+      "Closed": 1
+    },
+    "Hardware": {
+      "Open": 2,
+      "In Progress": 1,
+      "On Hold": 0,
+      "Resolved": 2,
+      "Closed": 1
+    },
+    "Network": {
+      "Open": 0,
+      "In Progress": 2,
+      "On Hold": 0,
+      "Resolved": 2,
+      "Closed": 0
+    },
+    "Other": {
+      "Open": 1,
+      "In Progress": 0,
+      "On Hold": 0,
+      "Resolved": 0,
+      "Closed": 1
+    },
+    "Software": {
+      "Open": 2,
+      "In Progress": 1,
+      "On Hold": 1,
+      "Resolved": 0,
+      "Closed": 1
+    }
+  },
+  "urgent_active": [
+    "TKT-1001",
+    "TKT-1003",
+    "TKT-1005",
+    "TKT-1008",
+    "TKT-1009",
+    "TKT-1013",
+    "TKT-1015",
+    "TKT-1017",
+    "TKT-1023"
+  ],
+  "stale_active": [
+    [
+      "TKT-1001",
+      "High",
+      21
+    ],
+    [
+      "TKT-1013",
+      "High",
+      16
+    ],
+    [
+      "TKT-1005",
+      "High",
+      13
+    ],
+    [
+      "TKT-1008",
+      "High",
+      10
+    ],
+    [
+      "TKT-1002",
+      "Medium",
+      19
+    ],
+    [
+      "TKT-1016",
+      "Medium",
+      14
+    ],
+    [
+      "TKT-1019",
+      "Medium",
+      8
+    ]
+  ],
+  "top_reporters": [
+    [
+      "Ravi Kumar",
+      3
+    ],
+    [
+      "Anil Reddy",
+      2
+    ],
+    [
+      "Arjun Singh",
+      2
+    ],
+    [
+      "Divya Iyer",
+      2
+    ],
+    [
+      "Fatima Khan",
+      2
+    ]
+  ],
+  "load_errors": []
+}

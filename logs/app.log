@@ -1,0 +1,48 @@
+2026-12-11 14:04:25,680 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:04:25,680 | ERROR    | helpdesk.repository | Ticket file not found: data\tickets.csv
+2026-12-11 14:04:25,680 | ERROR    | helpdesk.cli | File not found: data\tickets.csv
+2026-12-11 14:04:38,763 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:04:38,763 | ERROR    | helpdesk.repository | Ticket file not found: data\tickets.csv
+2026-12-11 14:04:38,763 | ERROR    | helpdesk.cli | File not found: data\tickets.csv
+2026-12-11 14:05:43,857 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:05:43,857 | ERROR    | helpdesk.repository | Ticket file not found: data\tickets.csv
+2026-12-11 14:05:43,857 | ERROR    | helpdesk.cli | File not found: data\tickets.csv
+2026-12-11 14:19:18,561 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:19:18,562 | ERROR    | helpdesk.repository | Ticket file not found: data\tickets.csv
+2026-12-11 14:19:18,562 | ERROR    | helpdesk.cli | File not found: data\tickets.csv
+2026-12-11 14:20:52,023 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:20:52,041 | ERROR    | helpdesk.repository | Ticket file not found: data\tickets.csv
+2026-12-11 14:20:52,042 | ERROR    | helpdesk.cli | File not found: data\tickets.csv
+2026-12-11 14:21:31,036 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:21:31,054 | ERROR    | helpdesk.repository | Ticket file not found: data\tickets.csv
+2026-12-11 14:21:31,055 | ERROR    | helpdesk.cli | File not found: data\tickets.csv
+2026-12-11 14:22:21,851 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:22:21,869 | ERROR    | helpdesk.repository | Ticket file not found: data\tickets.csv
+2026-12-11 14:22:21,870 | ERROR    | helpdesk.cli | File not found: data\tickets.csv
+2026-12-11 14:27:23,309 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:27:23,327 | ERROR    | helpdesk.repository | Ticket file not found: data\tickets.csv
+2026-12-11 14:27:23,327 | ERROR    | helpdesk.cli | File not found: data\tickets.csv
+2026-12-11 14:30:01,887 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:30:01,888 | ERROR    | helpdesk.repository | Ticket file not found: data\tickets.csv
+2026-12-11 14:30:01,888 | ERROR    | helpdesk.cli | File not found: data\tickets.csv
+2026-12-11 14:31:48,326 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:31:48,333 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 27: missing required field(s): employee
+2026-12-11 14:31:48,333 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+2026-12-11 14:31:48,333 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
+2026-12-11 14:31:48,333 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
+2026-12-11 14:31:48,333 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
+2026-12-11 14:31:48,333 | INFO     | helpdesk.repository | Loaded 25 tickets from C:\Users\sgaine\OneDrive - Cisco\Desktop\training-main\DAY06\helpdesk_project\data\tickets.csv (5 invalid rows skipped)
+2026-12-11 14:31:57,784 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:31:57,812 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 27: missing required field(s): employee
+2026-12-11 14:31:57,813 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+2026-12-11 14:31:57,813 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
+2026-12-11 14:31:57,813 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
+2026-12-11 14:31:57,813 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
+2026-12-11 14:31:57,813 | INFO     | helpdesk.repository | Loaded 25 tickets from C:\Users\sgaine\OneDrive - Cisco\Desktop\training-main\DAY06\helpdesk_project\data\tickets.csv (5 invalid rows skipped)
+2026-12-11 14:37:42,896 | INFO     | helpdesk.cli | Command: menu
+2026-12-11 14:37:42,907 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 27: missing required field(s): employee
+2026-12-11 14:37:42,907 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+2026-12-11 14:37:42,907 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
+2026-12-11 14:37:42,908 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
+2026-12-11 14:37:42,908 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
+2026-12-11 14:37:42,908 | INFO     | helpdesk.repository | Loaded 25 tickets from C:\Users\sgaine\OneDrive - Cisco\Desktop\training-main\DAY06\helpdesk_project\data\tickets.csv (5 invalid rows skipped)

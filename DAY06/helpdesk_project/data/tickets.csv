@@ -1,0 +1,31 @@
+ticket_id,employee,category,priority,status,date,description
+TKT-1001,Ravi Kumar,Hardware,High,Open,2026-11-20,Laptop not powering on after OS update
+TKT-1002,Priya Sharma,Software,Medium,In Progress,2026-11-22,MS Office activation failing with error 0xC004F074
+TKT-1003,Anil Reddy,Network,Critical,Open,2026-12-08,Entire 3rd floor has no Wi-Fi connectivity
+TKT-1004,Sneha Patel,Access,Low,Resolved,2026-11-15,Request access to shared finance drive
+TKT-1005,Kiran Rao,Email,High,On Hold,2026-11-28,Outlook not syncing calendar invites
+TKT-1006,Meera Nair,Hardware,Medium,Closed,2026-11-10,Replace faulty keyboard
+TKT-1007,Ravi Kumar,Software,Low,Open,2026-12-09,Install Python 3.13 on dev machine
+TKT-1008,Fatima Khan,Network,High,In Progress,2026-12-01,VPN disconnects every 10 minutes
+TKT-1009,Arjun Singh,Access,Critical,Open,2026-12-10,Locked out of ERP system before payroll run
+TKT-1010,Divya Iyer,Hardware,Low,Resolved,2026-11-18,Printer on 2nd floor jamming frequently
+TKT-1011,Priya Sharma,Email,Medium,Open,2026-12-05,Mailbox nearly full - request quota increase
+TKT-1012,Vikram Joshi,Other,Low,Closed,2026-11-05,Request new ergonomic chair
+TKT-1013,Anil Reddy,Software,High,Open,2026-11-25,Antivirus flagging internal build tool
+TKT-1014,Kavya Menon,Network,Medium,Resolved,2026-11-30,Slow internet in conference room B
+TKT-1015,Kiran Rao,Hardware,Critical,In Progress,2026-12-09,Server room UPS beeping - battery failure
+TKT-1016,Sneha Patel,Software,Medium,On Hold,2026-11-27,Adobe Acrobat license renewal pending
+TKT-1017,Rahul Verma,Access,High,Open,2026-12-11,New joiner needs AD account and email
+TKT-1018,Meera Nair,Email,Low,Closed,2026-11-12,Spam emails getting through filter
+TKT-1019,Fatima Khan,Hardware,Medium,Open,2026-12-03,External monitor flickering
+TKT-1020,Divya Iyer,Network,Low,Resolved,2026-11-21,Ethernet port at desk 42 not working
+TKT-1021,Arjun Singh,Software,Critical,Resolved,2026-12-02,CRM application crashing on login
+TKT-1022,Vikram Joshi,Access,Medium,In Progress,2026-12-06,Password reset for SAP account
+TKT-1023,Ravi Kumar,Email,High,Open,2026-12-10,Unable to send emails with attachments over 5MB
+TKT-1024,Kavya Menon,Other,Low,Open,2026-12-07,Request second monitor for design work
+TKT-1025,Rahul Verma,Hardware,High,Resolved,2026-11-29,Laptop battery swelling - urgent replacement
+TKT-1026,,Software,Low,Open,2026-12-01,Missing employee name - invalid row
+TKT-1027,Suresh Babu,Printer,Medium,Open,2026-12-02,Invalid category value
+TKT-1028,Lakshmi Devi,Network,Urgent,Open,2026-12-03,Invalid priority value
+TKT-1029,Mohan Das,Email,Low,Open,12/04/2026,Wrong date format
+TKT-1003,Duplicate User,Network,Low,Open,2026-12-04,Duplicate ticket id
