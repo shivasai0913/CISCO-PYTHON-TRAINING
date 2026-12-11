@@ -58,10 +58,12 @@ Exit codes: 0 = ok, 1 = some updates failed, 2 = file/data error, 3 = unexpected
 - **Exceptions**: `HelpdeskError` → `TicketValidationError`, `TicketNotFoundError`, `InvalidStatusTransitionError`, `TicketFileError`
 - **Logging**: every load, skipped row, filter, update, save and error goes to `logs/app.log`
 
-## Team allocation
+##Team allocation
+Participant	Name	Responsibilities
+Participant 1	Shiva	models.py, repository.py (data model, CSV file handling, validation, search/filter), data/tickets.csv
+Participant 2	Chandana	reports.py, status update workflow (update_status, bulk_update_status), CLI menu, exceptions.py, logger.py
+Participant 3	Amulya	tests/test_helpdesk.py (unit testing), integration testing, validation of all modules, project documentation and demo preparation
 
-- **Participant 1**: `models.py`, `repository.py` (data model, file handling, search/filter), `data/tickets.csv`
-- **Participant 2**: `reports.py`, update workflow (`update_status`, `bulk_update_status`, CLI menu), `exceptions.py`, `logger.py`, `tests/`
 
 ## Suggested demo flow (about 5 min)
 
