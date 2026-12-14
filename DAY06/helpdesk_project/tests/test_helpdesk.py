@@ -148,7 +148,7 @@ class TestFileHandling(BaseCase):
         self.assertEqual(fresh.get("TKT-1001").status, "Resolved")
 
 
-# ----------------------------------------------------------------------
+# -----------------------------------------------------------------------
 class TestSearchFilter(BaseCase):
     def ids(self, tickets):
         return {t.ticket_id for t in tickets}
