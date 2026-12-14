@@ -14,12 +14,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-import main as cli  # noqa: E402
-from helpdesk.exceptions import (InvalidStatusTransitionError, TicketFileError,  # noqa: E402
+import DAY06.helpdesk_project.main as cli  # noqa: E402
+from DAY06.helpdesk_project.helpdesk.exceptions import (InvalidStatusTransitionError, TicketFileError,  # noqa: E402
                                  TicketNotFoundError, TicketValidationError)
-from helpdesk.models import CSV_FIELDS, Ticket  # noqa: E402
-from helpdesk.reports import ReportGenerator  # noqa: E402
-from helpdesk.repository import TicketRepository  # noqa: E402
+from DAY06.helpdesk_project.helpdesk.models import CSV_FIELDS, Ticket  # noqa: E402
+from DAY06.helpdesk_project.helpdesk.reports import ReportGenerator  # noqa: E402
+from DAY06.helpdesk_project.helpdesk.repository import TicketRepository  # noqa: E402
 
 TODAY = date.today()
 
