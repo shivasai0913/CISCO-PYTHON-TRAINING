@@ -18,7 +18,7 @@
 2026-12-11 11:35:06,222 | INFO     | helpdesk.reports | JSON report written to reports/summary_report.json
 2026-12-11 11:35:06,278 | INFO     | helpdesk.cli | Command: report
 2026-12-11 11:35:06,281 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 27: missing required field(s): employee
-2026-12-11 11:35:06,281 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+2026-12-11 11:35:06,281 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer.' (allowed: Access, Email, Hardware, Network, Other, Software)
 2026-12-11 11:35:06,281 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
 2026-12-11 11:35:06,281 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
 2026-12-11 11:35:06,281 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
