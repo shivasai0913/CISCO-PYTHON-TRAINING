@@ -209,7 +209,7 @@ def main(argv=None):
         log.error("%s", exc)
         print(f"Error: {exc}", file=sys.stderr)
         return 2
-    except BrokenPipeError:            # e.g. output piped into `head`
+    except BrokenPipeError:            # e.g. output piped into `head `
         sys.stderr.close()
         return 0
     except KeyboardInterrupt:

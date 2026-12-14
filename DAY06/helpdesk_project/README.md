@@ -1,4 +1,4 @@
-# IT Helpdesk Ticket Management & Analyzer
+# IT Helpdesk Ticket Management & Analyzer #
 
 A lightweight command-line (CLI) application built using Python 3.9+ standard library. It loads helpdesk tickets from CSV files, validates ticket data, and allows users to filter, search, and update ticket statuses. It also generates operational summary reports in TXT and JSON formats and maintains application logs.
 
