@@ -87,3 +87,4 @@
 2026-12-14 08:56:17,960 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
 2026-12-14 08:56:17,960 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
 2026-12-14 08:56:17,960 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
+2026-12-14 08:56:17,961 | INFO     | helpdesk.repository | Loaded 25 tickets from C:\Users\sgaine\OneDrive - Cisco\Desktop\training-main\DAY06\helpdesk_project\data\tickets.csv (5 invalid rows skipped)
