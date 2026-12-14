@@ -172,3 +172,17 @@ ted YYYY-MM-DD)
 2026-12-14 15:01:10,155 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
 2026-12-14 15:01:10,155 | INFO     | helpdesk.repository | Loaded 25 tickets from C:\Users\sgaine\OneDrive - Cisco\Desktop\training-main\DAY06\helpdesk_project\data\tickets.csv (5 invalid rows skipped)
 2026-12-14 15:02:28,178 | INFO     | helpdesk.repository | Filter priority=high status=open category=software employee=krishna -> 0 result(s)
+2026-12-14 16:06:24,363 | INFO     | helpdesk.cli | Command: menu
+2026-12-14 16:06:24,386 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 27: missing required field(s): employee
+2026-12-14 16:06:24,387 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+2026-12-14 16:06:24,388 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
+2026-12-14 16:06:24,388 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
+2026-12-14 16:06:24,389 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
+2026-12-14 16:06:24,389 | INFO     | helpdesk.repository | Loaded 25 tickets from C:\Users\sgaine\OneDrive - Cisco\Desktop\training-main\DAY06\helpdesk_project\data\tickets.csv (5 invalid rows skipped)
+2026-12-14 16:09:08,666 | INFO     | helpdesk.cli | Command: menu
+2026-12-14 16:09:08,697 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 27: missing required field(s): employee
+2026-12-14 16:09:08,698 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 28: invalid category 'Printer' (allowed: Access, Email, Hardware, Network, Other, Software)
+2026-12-14 16:09:08,699 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 29: invalid priority 'Urgent' (allowed: Critical, High, Low, Medium)
+2026-12-14 16:09:08,700 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 30: invalid date '12/04/2026' (expected YYYY-MM-DD)
+2026-12-14 16:09:08,700 | WARNING  | helpdesk.repository | Skipped invalid ticket - Row 31: duplicate ticket_id 'TKT-1003'
+2026-12-14 16:09:08,700 | INFO     | helpdesk.repository | Loaded 25 tickets from C:\Users\sgaine\OneDrive - Cisco\Desktop\training-main\DAY06\helpdesk_project\data\tickets.csv (5 invalid rows skipped)
