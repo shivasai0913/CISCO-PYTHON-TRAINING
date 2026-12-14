@@ -15,7 +15,7 @@ class TicketValidationError(HelpdeskError):
 
 
 class TicketNotFoundError(HelpdeskError):
-    """Raised when a ticket ID does not exist."""
+    """Raised when a ticket ID does not  exist."""
 
     def __init__(self, ticket_id):
         self.ticket_id = ticket_id

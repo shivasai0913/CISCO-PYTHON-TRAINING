@@ -104,7 +104,7 @@ class Ticket:
             "description": self.description,
         }
 
-    # ---------- behaviour ----------
+    # ---------- behaviour -----------
     @property
     def is_active(self):
         return self.status not in {"Resolved", "Closed"}

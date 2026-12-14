@@ -28,4 +28,4 @@ TKT-1026,,Software,Low,Open,2026-12-01,Missing employee name - invalid row
 TKT-1027,Suresh Babu,Printer,Medium,Open,2026-12-02,Invalid category value
 TKT-1028,Lakshmi Devi,Network,Urgent,Open,2026-12-03,Invalid priority value
 TKT-1029,Mohan Das,Email,Low,Open,12/04/2026,Wrong date format
-TKT-1003,Duplicate User,Network,Low,Open,2026-12-04,Duplicate ticket id
+TKT-1003,Duplicate User,Network,Low,Open,2026-12-04,Duplicate ticket id.

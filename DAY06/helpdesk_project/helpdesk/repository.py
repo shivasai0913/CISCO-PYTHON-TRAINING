@@ -21,7 +21,7 @@ class TicketRepository:
         self.errors = []           # validation messages from last load
         self.source_path = None
 
-    # ------------------------------------------------------------------
+    # -------------------------------------------------------------------
     # File handling
     # ------------------------------------------------------------------
     def load_csv(self, path):

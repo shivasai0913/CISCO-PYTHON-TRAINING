@@ -19,7 +19,7 @@ class ReportGenerator:
     def __init__(self, repository):
         self.repo = repository
 
-    # ---------- raw numbers ----------
+    # ---------- raw numbers -----------
     def summary(self):
         tickets = list(self.repo.tickets.values())
         total = len(tickets)
