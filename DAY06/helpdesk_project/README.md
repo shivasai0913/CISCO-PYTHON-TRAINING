@@ -397,6 +397,6 @@ The project helps improve ticket management, maintain data quality, enforce stat
 
 **Project:** IT Helpdesk Ticket Management & Analyzer
 
-**Team Members:** Shiva | Chandana | Amulya
+**Team Members:** Shiva Sai | Chandana | Amulya
 
 **Project Type:** Python CLI Application
